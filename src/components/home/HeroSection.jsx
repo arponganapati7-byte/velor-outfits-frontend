@@ -95,9 +95,9 @@ export default function HeroSection() {
       className="
         relative isolate
         w-full
-        aspect-[16/9]
-        md:aspect-[16/7.5]
-        max-md:aspect-[9/11]
+        aspect-[16/9].
+        md:aspect-[16/7.5].
+        max-md:aspect-[9/11].
         overflow-hidden
         text-white
         transition-colors duration-500
@@ -182,7 +182,7 @@ export default function HeroSection() {
       <div
         className="
           absolute inset-0 -z-10 hidden md:block
-          bg-gradient-to-r
+          bg-gradient-to-r.
           from-[#061522]/80
           via-[#061522]/35
           to-transparent
@@ -194,7 +194,7 @@ export default function HeroSection() {
       <div
         className="
           absolute inset-0 -z-10 md:hidden
-          bg-gradient-to-b
+          bg-gradient-to-b.
           from-black/45
           via-black/10
           to-black/70
@@ -207,9 +207,9 @@ export default function HeroSection() {
         className="
           pointer-events-none
           absolute -left-40 -top-40 -z-10
-          h-[500px] w-[500px]
+           w-[500px].
           rounded-full
-          border border-white/[0.08]
+          border border-white/[0.08].
         "
       />
 
@@ -247,16 +247,16 @@ export default function HeroSection() {
             }}
             className="
               relative z-10
-              max-w-[520px]
-              max-md:mt-[-35px]
-              md:mt-[-20px]
+              max-w-[520px].
+              max-md:mt-[-35px].
+              md:mt-[-20px].
             "
           >
             {/* EYEBROW */}
 
             <div className="mb-6 flex items-center gap-3 max-md:mb-5">
               <span
-                className="h-[2px] w-8"
+                className="h-[2px]. w-8"
                 style={{
                   backgroundColor: slide.accent,
                 }}
@@ -300,7 +300,7 @@ export default function HeroSection() {
               "
             >
               <span
-                className="mt-1 h-12 w-[2px] shrink-0"
+                className="mt-1 h-12 w-[2px]. shrink-0"
                 style={{
                   backgroundColor: slide.accent,
                 }}
@@ -308,12 +308,12 @@ export default function HeroSection() {
 
               <p
                 className="
-                  max-w-[420px]
+                  max-w-[420px].
                   text-base leading-8
                   text-white/90
                   sm:text-lg
                   md:text-xl
-                  max-md:max-w-[310px]
+                  max-md:max-w-[310px].
                   max-md:text-[13px]
                   max-md:leading-[1.8]
                 "
@@ -340,7 +340,7 @@ export default function HeroSection() {
               }}
               className="
                 group ml-1 mt-8
-                inline-flex min-h-[52px]
+                inline-flex min-h-[52px].
                 items-center justify-center gap-5
                 bg-white px-7 py-4
                 text-[#123B59]
@@ -350,7 +350,7 @@ export default function HeroSection() {
                 hover:bg-[#FFE500]
                 md:ml-5
                 max-md:mt-6
-                max-md:min-h-[48px]
+                max-md:min-h-[48px].
               "
             >
               {slide.button}
