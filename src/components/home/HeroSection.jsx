@@ -16,9 +16,9 @@ const slides = [
       "Make your everyday look unforgettable. Discover the latest styles from VELOR OUTFITS.",
     button: "SHOP THE COLLECTION",
 
-    desktopImage: "/images/hero/desktop/slide-3.jpg",
+    desktopImage: "/images/hero/desktop/slide-3.png",
 
-    mobileImage: "/images/hero/mobile/slide-2.jpg",
+    mobileImage: "/images/hero/mobile/slide-2.png",
     background: "#087BC1",
     accent: "#FFE500",
     number: "01",
