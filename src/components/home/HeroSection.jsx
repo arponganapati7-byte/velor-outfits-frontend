@@ -44,7 +44,7 @@ const slides = [
       "Upgrade your wardrobe with versatile essentials made for everyday expression.",
     button: "EXPLORE NOW",
 
-    desktopImage: "/images/hero/desktop/slide-1.png",
+    desktopImage: "/images/hero/desktop/slide-1.jpg",
     mobileImage: "/images/hero/mobile/slide-3.png",
 
     background: "#176D70",
