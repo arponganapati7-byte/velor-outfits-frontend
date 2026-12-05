@@ -1,7 +1,6 @@
 
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
@@ -10,40 +9,36 @@ export default function PromotionalBanner() {
   return (
     <section className="bg-white px-5 py-16 sm:px-8 sm:py-20 lg:px-16 lg:py-24">
       <div className="mx-auto max-w-[1600px]">
-
         <motion.div
           initial={{ opacity: 0, y: 35 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, amount: 0.2 }}
-          transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
+          transition={{
+            duration: 0.7,
+            ease: [0.22, 1, 0.36, 1],
+          }}
           className="
             relative isolate overflow-hidden
-            min-h-[480px]
+            min-h-[480px].
             bg-[#101820]
-            sm:min-h-[520px]
-            lg:min-h-[560px]
+            sm:min-h-[520px].
+            lg:min-h-[560px].
           "
         >
-          {/* Background Image */}
-          <div className="absolute inset-0 -z-30">
-            <Image
-              src="/images/banners/promo-banner.jpg"
-              alt="VELOR OUTFITS promotional fashion campaign"
-              fill
-              priority={false}
-              sizes="(max-width: 768px) 100vw, 90vw"
-              className="object-cover object-center"
-            />
-          </div>
+          {/* Premium Gradient Background */}
+          <div className="absolute inset-0 -z-30 bg-gradient-to-br. from-[#263746] via-[#101820] to-[#07131D]" />
+
+          {/* Ambient Yellow Lighting */}
+          <div className="pointer-events-none absolute inset-0 -z-20 bg-[radial-gradient(ellipse_at_75%_35%,rgba(255,229,0,0.13),transparent_45%)]" />
 
           {/* Dark Overlay */}
-          <div className="absolute inset-0 -z-20 bg-black/45" />
+          <div className="absolute inset-0 -z-20 bg-black/20" />
 
           {/* Gradient Overlay */}
           <div
             className="
               absolute inset-0 -z-10
-              bg-gradient-to-r
+              bg-gradient-to-r.
               from-[#07131D]/95
               via-[#07131D]/65
               to-transparent
@@ -51,9 +46,10 @@ export default function PromotionalBanner() {
           />
 
           {/* Decorative Circle */}
-          <div className="pointer-events-none absolute -right-32 -top-32 h-[400px] w-[400px] rounded-full border border-white/10 sm:h-[550px] sm:w-[550px]" />
+          <div className="pointer-events-none absolute -right-32 -top-32 h-[400px]. w-[400px]. rounded-full border border-white/10 sm:h-[550px]. sm:w-[550px]." />
 
-          <div className="relative flex min-h-[480px] flex-col justify-center px-6 py-16 sm:min-h-[520px] sm:px-10 lg:min-h-[560px] lg:px-16 xl:px-20">
+          {/* Content */}
+          <div className="relative flex min-h-[480px]. flex-col justify-center px-6 py-16 sm:min-h-[520px]. sm:px-10 lg:min-h-[560px]. lg:px-16 xl:px-20">
 
             {/* Campaign Label */}
             <motion.div
@@ -63,7 +59,7 @@ export default function PromotionalBanner() {
               transition={{ delay: 0.2, duration: 0.5 }}
               className="mb-6 flex items-center gap-3"
             >
-              <span className="h-[2px] w-8 bg-[#FFE500]" />
+              <span className="h-[2px]. w-8 bg-[#FFE500]" />
 
               <p className="text-[9px] font-extrabold uppercase tracking-[0.3em] text-[#FFE500] sm:text-xs">
                 LIMITED TIME OFFER
@@ -77,7 +73,7 @@ export default function PromotionalBanner() {
               viewport={{ once: true }}
               transition={{ delay: 0.3, duration: 0.6 }}
               className="
-                max-w-[700px]
+                max-w-[700px].
                 text-[clamp(3.5rem,9vw,7rem)]
                 font-black uppercase
                 leading-[0.85]
@@ -121,7 +117,7 @@ export default function PromotionalBanner() {
               viewport={{ once: true }}
               transition={{ delay: 0.55, duration: 0.5 }}
               className="
-                mt-5 max-w-[400px]
+                mt-5 max-w-[400px].
                 text-xs leading-7 text-white/75
                 sm:text-sm sm:leading-8
               "
@@ -141,7 +137,7 @@ export default function PromotionalBanner() {
               <Link
                 href="/products"
                 className="
-                  group inline-flex min-h-[50px]
+                  group inline-flex min-h-[50px].
                   items-center gap-5
                   bg-[#FFE500] px-6 py-4
                   text-[#111827]
