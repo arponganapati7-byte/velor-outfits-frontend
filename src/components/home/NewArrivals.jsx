@@ -172,7 +172,7 @@ export default function NewArrivals() {
           <div>
 
             <div className="mb-3 flex items-center gap-3">
-              <span className="h-[2px]. w-8 bg-[#087BC1]" />
+              <span className="h-[2px] w-8 bg-[#087BC1]" />
 
               <p className="
                 text-[10px]
@@ -270,7 +270,7 @@ export default function NewArrivals() {
                 key={index}
                 className="animate-pulse"
               >
-                <div className="aspect-[4/5]. bg-gray-200" />
+                <div className="aspect-[4/5] bg-gray-200" />
 
                 <div className="pt-4">
                   <div className="h-3 w-20 bg-gray-200" />
